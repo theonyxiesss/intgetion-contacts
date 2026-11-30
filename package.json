@@ -1,11 +1,12 @@
 {
   "name": "@intgetion/contacts",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Candidate contacts for INTGETION JOB LIST: email, phone, Telegram and links, behind one service (D16).",
   "license": "UNLICENSED",
   "type": "module",
   "exports": {
     ".": "./src/modules/contacts/service/index.ts",
+    "./db": "./src/db/owned.ts",
     "./server": "./src/server/app.ts"
   },
   "scripts": {
@@ -16,7 +17,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.2",
     "drizzle-orm": "^0.45.3",
     "pino": "10.4.0",
     "postgres": "^3.4.9",
